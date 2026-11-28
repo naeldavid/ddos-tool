@@ -226,7 +226,7 @@ class HttpFlood:
                 self._send()
             except Exception:
                 self.stats.add_error()
-                time.sleep(0.1)  # Backoff on error
+                time.sleep(0.1)
     
     def _generate_table(self, rps, requests, errors, elapsed):
         """Generate rich table for display"""
