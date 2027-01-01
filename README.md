@@ -70,7 +70,7 @@ overload [OPTIONS] <TARGET>
 
 One proxy per line:
 
-```
+```text
 http://192.168.1.1:8080
 http://10.0.0.1:3128
 192.168.2.1:8080
