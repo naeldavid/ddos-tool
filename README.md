@@ -30,7 +30,7 @@ overload [OPTIONS] <TARGET>
 ### Arguments
 
 | Flag | Default | Description |
-|------|---------|-------------|
+| --- | --- | --- |
 | `-c, --connections` | 100 | Concurrent connections |
 | `-r, --requests-per-conn` | 100 | Requests per connection |
 | `-d, --duration` | 0 | Duration in seconds (0 = unlimited) |
@@ -41,7 +41,7 @@ overload [OPTIONS] <TARGET>
 ### Attack Modes
 
 | Mode | Description |
-|------|-------------|
+| --- | --- |
 | `http2` | HTTP/2 multiplexed requests, maximum throughput |
 | `flood` | Burst flooding with configurable rate |
 | `slowloris` | Hold connections open, drain server resources |
